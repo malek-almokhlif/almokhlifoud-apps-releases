@@ -19,6 +19,11 @@
       "hidden": false,
       "stopped": true,
       "message": "أوقف قسم التقنية هذا البرنامج مؤقتًا."
+    },
+    "mailcraft": {
+      "hidden": true,
+      "stopped": false,
+      "message": ""
     }
   }
 }
