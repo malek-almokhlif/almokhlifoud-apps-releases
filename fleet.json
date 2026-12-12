@@ -45,6 +45,11 @@
       "stopped": false,
       "message": ""
     },
+    "soundcraft": {
+      "hidden": true,
+      "stopped": false,
+      "message": ""
+    },
     "vectorcraft": {
       "hidden": true,
       "stopped": false,
