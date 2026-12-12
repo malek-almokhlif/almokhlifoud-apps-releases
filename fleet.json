@@ -1,5 +1,10 @@
 {
   "apps": {
+    "anicraft": {
+      "hidden": true,
+      "stopped": false,
+      "message": ""
+    },
     "gridcraft": {
       "hidden": false,
       "stopped": true,
