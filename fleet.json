@@ -1,0 +1,9 @@
+{
+  "apps": {
+    "gridcraft": {
+      "hidden": false,
+      "stopped": true,
+      "message": "أوقف قسم التقنية هذا البرنامج مؤقتًا."
+    }
+  }
+}
