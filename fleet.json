@@ -25,6 +25,11 @@
       "stopped": false,
       "message": ""
     },
+    "notecraft": {
+      "hidden": true,
+      "stopped": false,
+      "message": ""
+    },
     "pdfcraft": {
       "hidden": true,
       "stopped": false,
