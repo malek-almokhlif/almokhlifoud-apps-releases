@@ -45,5 +45,12 @@
       "stopped": false,
       "message": ""
     }
+  },
+  "devices": {
+    "7d1504c2e3c22c84": {
+      "pin": {
+        "artcraft-launcher": "0.2.6"
+      }
+    }
   }
 }
