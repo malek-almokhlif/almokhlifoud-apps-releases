@@ -50,7 +50,8 @@
     "7d1504c2e3c22c84": {
       "pin": {
         "artcraft-launcher": "0.2.6",
-        "wordcraft": "0.1.1"
+        "wordcraft": "0.1.1",
+        "gridcraft": "0.26.0"
       }
     }
   }
