@@ -47,6 +47,9 @@
     },
     "artcraft-launcher": {
       "pin": "0.2.11"
+    },
+    "gridcraft": {
+      "floor": "0.27.0"
     }
   },
   "devices": {
