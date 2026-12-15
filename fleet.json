@@ -49,9 +49,14 @@
   "devices": {
     "7d1504c2e3c22c84": {
       "pin": {
-        "artcraft-launcher": "0.2.10",
+        "artcraft-launcher": "0.2.11",
         "wordcraft": "0.1.1",
         "gridcraft": "0.27.0"
+      }
+    },
+    "1e4b3f0ede132bdb": {
+      "pin": {
+        "artcraft-launcher": "0.2.11"
       }
     }
   },
