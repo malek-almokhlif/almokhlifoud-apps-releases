@@ -52,11 +52,7 @@
         "artcraft-launcher": "0.2.11",
         "wordcraft": "0.1.1",
         "gridcraft": "0.27.0"
-      },
-      "stopped": [
-        "launcher",
-        "*"
-      ]
+      }
     },
     "1e4b3f0ede132bdb": {
       "pin": {
