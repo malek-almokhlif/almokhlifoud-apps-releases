@@ -56,13 +56,7 @@
   "devices": {
     "7d1504c2e3c22c84": {
       "pin": {
-        "wordcraft": "0.1.1",
-        "gridcraft": "0.31.0"
-      }
-    },
-    "1e4b3f0ede132bdb": {
-      "pin": {
-        "gridcraft": "0.31.0"
+        "wordcraft": "0.1.1"
       }
     }
   },
