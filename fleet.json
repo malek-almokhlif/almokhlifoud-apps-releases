@@ -52,11 +52,7 @@
     "7d1504c2e3c22c84": {
       "pin": {
         "wordcraft": "0.1.1"
-      },
-      "stopped": [
-        "launcher",
-        "*"
-      ]
+      }
     },
     "4c1a2330c66ec7d2": {
       "pin": {
