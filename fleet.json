@@ -61,7 +61,8 @@
     },
     "1e4b3f0ede132bdb": {
       "pin": {
-        "artcraft-launcher": "0.2.13"
+        "artcraft-launcher": "0.2.13",
+        "wordcraft": "0.1.1"
       }
     }
   },
