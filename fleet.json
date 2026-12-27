@@ -55,7 +55,8 @@
     },
     "7d1504c2e3c22c84": {
       "pin": {
-        "artcraft-launcher": "0.2.15"
+        "artcraft-launcher": "0.2.15",
+        "gridcraft": "0.34.0"
       }
     }
   },
