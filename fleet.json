@@ -49,13 +49,13 @@
     },
     "1e4b3f0ede132bdb": {
       "pin": {
-        "artcraft-launcher": "0.2.15",
+        "artcraft-launcher": "0.2.16",
         "gridcraft": "0.34.0"
       }
     },
     "7d1504c2e3c22c84": {
       "pin": {
-        "artcraft-launcher": "0.2.15",
+        "artcraft-launcher": "0.2.16",
         "gridcraft": "0.34.0"
       }
     }
@@ -110,5 +110,5 @@
     "a5fc12086184f085",
     "b89a87949159c1db"
   ],
-  "at": 1798372554
+  "at": 1798383071
 }
