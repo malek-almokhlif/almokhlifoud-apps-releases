@@ -46,6 +46,9 @@
     "gridcraft": {
       "floor": "0.27.0",
       "pin": "0.33.0"
+    },
+    "wordcraft": {
+      "pin": "0.1.1"
     }
   },
   "devices": {
