@@ -30,11 +30,6 @@
       "stopped": false,
       "message": ""
     },
-    "vectorcraft": {
-      "hidden": true,
-      "stopped": false,
-      "message": ""
-    },
     "artcraft-launcher": {
       "pin": "0.2.11"
     },
