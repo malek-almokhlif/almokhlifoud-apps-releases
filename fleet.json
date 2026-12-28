@@ -67,12 +67,12 @@
     },
     "1e4b3f0ede132bdb": {
       "pin": {
-        "artcraft-launcher": "0.2.17"
+        "artcraft-launcher": "0.2.18"
       }
     },
     "7d1504c2e3c22c84": {
       "pin": {
-        "artcraft-launcher": "0.2.17"
+        "artcraft-launcher": "0.2.18"
       }
     }
   },
@@ -116,5 +116,5 @@
     "a5fc12086184f085",
     "b89a87949159c1db"
   ],
-  "at": 1798458577
+  "at": 1798470730
 }
