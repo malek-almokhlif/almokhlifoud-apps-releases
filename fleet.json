@@ -42,6 +42,12 @@
     },
     "deckcraft": {
       "hidden": true
+    },
+    "rasam": {
+      "allowed": [
+        "1e4b3f0ede132bdb",
+        "7d1504c2e3c22c84"
+      ]
     }
   },
   "devices": {
@@ -120,7 +126,7 @@
     "a5fc12086184f085",
     "b89a87949159c1db"
   ],
-  "at": 1798548888,
+  "at": 1798549217,
   "hurry": {
     "20de85cdb67ae391": 1798546055
   }
