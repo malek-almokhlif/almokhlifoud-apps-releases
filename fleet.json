@@ -72,13 +72,13 @@
     },
     "1e4b3f0ede132bdb": {
       "pin": {
-        "artcraft-launcher": "0.2.20",
+        "artcraft-launcher": "0.2.21",
         "rasam": "0.1.1"
       }
     },
     "7d1504c2e3c22c84": {
       "pin": {
-        "artcraft-launcher": "0.2.20",
+        "artcraft-launcher": "0.2.21",
         "rasam": "0.1.1"
       }
     }
@@ -125,7 +125,7 @@
     "a5fc12086184f085",
     "b89a87949159c1db"
   ],
-  "at": 1798626002,
+  "at": 1798628538,
   "hurry": {
     "20de85cdb67ae391": 1798626002,
     "7d1504c2e3c22c84": 1798617672,
